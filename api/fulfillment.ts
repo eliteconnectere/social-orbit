@@ -1,6 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
-import { pricingConfig, calculatePrice } from "../src/pricing";
-import { submitPromotionOrder } from "../lib/fulfillment";
+import { pricingConfig, calculatePrice } from "../src/pricing.js";
+import { submitPromotionOrder } from "../lib/fulfillment.js";
 
 export default async function handler(req, res) {
   if (req.method !== "POST") {
