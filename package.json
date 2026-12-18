@@ -1,6 +1,6 @@
 {
   "name": "socialorbit",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "type": "module",
   "scripts": {
@@ -16,5 +16,7 @@
     "react-dom": "latest",
     "lucide-react": "latest"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "@types/node": "22.18.0"
+  }
 }
